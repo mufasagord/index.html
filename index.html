@@ -1,0 +1,11 @@
+
+# Read the portfolio HTML file and show the first 50 lines to confirm it's correct
+with open("/mnt/agents/output/edwin_portfolio.html", "r", encoding="utf-8") as f:
+    content = f.read()
+
+print("✅ File is ready!")
+print(f"📁 Total size: {len(content):,} characters")
+print(f"\n📝 First 10 lines:")
+print("-" * 60)
+for i, line in enumerate(content.split('\n')[:10], 1):
+    print(f"{i:2}. {line[:80]}")
